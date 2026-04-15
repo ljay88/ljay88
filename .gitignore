@@ -1,0 +1,8 @@
+```
+# Dependencies
+knowledge-to-video/
+
+# Fonts (if they are large binary files)
+*.ttf
+*.otf
+```
